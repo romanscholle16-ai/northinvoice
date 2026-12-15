@@ -1,0 +1,41 @@
+name: Mirror live public site
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - .github/workflows/mirror-public-site.yml
+  schedule:
+    - cron: '17 9 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Download live public files
+        run: |
+          set -euo pipefail
+          mkdir -p site
+          base="https://northinvoice-c1dlab.freebuff.site"
+          for f in index.html styles.css app.js pricing.js config.js robots.txt sitemap.xml og-image.png; do
+            curl -fsSL --retry 3 "$base/$f" -o "site/$f"
+          done
+          curl -fsSL --retry 3 "$base/privacy" -o "site/privacy.html"
+          curl -fsSL --retry 3 "$base/terms" -o "site/terms.html"
+      - name: Commit changes if the live site changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then
+            echo "No public site changes."
+          else
+            git commit -m "Mirror live public site"
+            git push
+          fi
