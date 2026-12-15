@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NorthInvoice — Free Private Invoice, Receipt &amp; Quote Generator for Canada</title>
+  <meta name="description" content="Create free invoices, receipts and quotes in your browser. GST, HST and PST presets, no signup, no upload and no watermark. Built for Canadian freelancers and small businesses.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="canonical" href="https://northinvoice-c1dlab.freebuff.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NorthInvoice">
+  <meta property="og:title" content="NorthInvoice — Free invoices that stay in your browser">
+  <meta property="og:description" content="Free invoice, receipt and quote generator for Canadian freelancers and small businesses. No signup, no upload, no watermark.">
+  <meta property="og:url" content="https://northinvoice-c1dlab.freebuff.site/">
+  <meta property="og:image" content="https://northinvoice-c1dlab.freebuff.site/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NorthInvoice: free invoices that stay in your browser.">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NorthInvoice — Free invoices that stay in your browser">
+  <meta name="twitter:description" content="Free invoice, receipt and quote generator for Canadian freelancers. No signup, no upload, no watermark.">
+  <meta name="twitter:image" content="https://northinvoice-c1dlab.freebuff.site/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231c2722'/%3E%3Cpath d='M20 6l3.2 10.8L34 20l-10.8 3.2L20 34l-3.2-10.8L6 20l10.8-3.2z' fill='%23f6f1e7'/%3E%3Ccircle cx='20' cy='20' r='2.6' fill='%23b84a24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NorthInvoice",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any modern web browser",
+    "url": "https://northinvoice-c1dlab.freebuff.site/",
+    "description": "Free, privacy-first invoice, receipt and quote generator for Canadian freelancers and small businesses. Documents stay in the browser.",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CAD"
+    },
+    "featureList": [
+      "Invoice, receipt and quote generator",
+      "GST, HST and PST tax presets",
+      "Local document storage",
+      "Print or save as PDF",
+      "JSON backup and restore"
+    ]
+  }
+  </script>
+  <script src="config.js" defer></script>
+  <script src="pricing.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tool">Skip to the free invoice tool</a>
+
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="NorthInvoice home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" focusable="false">
+            <rect width="40" height="40" rx="11" fill="currentColor"></rect>
+            <path d="M20 6l3.2 10.8L34 20l-10.8 3.2L20 34l-3.2-10.8L6 20l10.8-3.2z" fill="#f6f1e7"></path>
+            <circle cx="20" cy="20" r="2.6" fill="#b84a24"></circle>
+          </svg>
+        </span>
+        <span class="brand-word">North<span class="brand-word-accent">Invoice</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#tool">Free tool</a>
+        <a href="#how">How it works</a>
+        <a href="#pro">Pro Pack</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-small header-cta" href="#tool">Open the tool</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero no-print" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Free for Canadian freelancers and small businesses</p>
+          <h1 id="hero-title">Invoices that <span class="hero-highlight">stay in your browser.</span></h1>
+          <p class="hero-lead">Create clean invoices, receipts and quotes in minutes. No account, no upload and no watermark. Your client details never leave this device.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="#tool">
+              Create a free document
+              <svg class="icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="btn btn-secondary btn-large" href="#pro">See the Pro Pack</a>
+          </div>
+          <ul class="hero-points" role="list">
+            <li>No signup</li>
+            <li>GST / HST / PST ready</li>
+            <li>Print or save as PDF</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="paper-stack">
+            <div class="paper-back"></div>
+            <div class="paper-sheet">
+              <div class="paper-head">
+                <div class="paper-brand"><span class="paper-logo"></span><span>Harbour &amp; Pine Studio</span></div>
+                <span class="paper-tag">Invoice</span>
+              </div>
+              <div class="paper-parties">
+                <div>
+                  <span class="paper-label">Billed to</span>
+                  <strong>Cedar Lane Cafe</strong>
+                  <span>Victoria, BC</span>
+                </div>
+                <div class="paper-meta">
+                  <span>INV-2026-0142</span>
+                  <span>Due Dec 29, 2026</span>
+                </div>
+              </div>
+              <div class="paper-rows">
+                <div class="paper-row"><span>Brand identity package</span><span>$1,400.00</span></div>
+                <div class="paper-row"><span>Menu design</span><span>$350.00</span></div>
+              </div>
+              <div class="paper-total"><span>Total due</span><strong>$1,977.50</strong></div>
+              <div class="paper-foot">HST 13% · CAD</div>
+            </div>
+            <div class="paper-chip">
+              <span class="paper-chip-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+              </span>
+              <span><strong>Private by design</strong>Data stays on this device.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip no-print" aria-label="Why use NorthInvoice">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+          </span>
+          <div>
+            <h2>Stays in your browser</h2>
+            <p>No account, no upload and no tracking scripts.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+          </span>
+          <div>
+            <h2>Three document types</h2>
+            <p>Invoices, receipts and quotes in one place.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M6 19L18 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><circle cx="7.5" cy="7.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><circle cx="16.5" cy="16.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle></svg>
+          </span>
+          <div>
+            <h2>Canadian tax presets</h2>
+            <p>GST, HST and PST presets you can edit.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M7 9V4h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+          <div>
+            <h2>Clean PDF output</h2>
+            <p>Print or save as PDF on Letter paper.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tool-section" id="tool" aria-labelledby="tool-title">
+      <div class="container">
+        <div class="section-head tool-head no-print">
+          <p class="eyebrow">The generator</p>
+          <h2 id="tool-title">Build your document.</h2>
+          <p>Fill in the form. The preview updates as you type. Nothing is sent to a server.</p>
+        </div>
+
+        <div id="storage-warning" class="warning-banner no-print" role="status" hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 4l9 16H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M12 10v4M12 17h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+          <span id="storage-warning-text">This browser is blocking local storage. Your document still works, but it will be lost on refresh. Use Export JSON to keep a backup.</span>
+        </div>
+
+        <div class="tool-shell">
+          <div class="tool-bar no-print">
+            <div class="type-switch" role="group" aria-label="Document type">
+              <button type="button" class="type-btn is-active" data-doc-type="invoice" aria-pressed="true">Invoice</button>
+              <button type="button" class="type-btn" data-doc-type="receipt" aria-pressed="false">Receipt</button>
+              <button type="button" class="type-btn" data-doc-type="quote" aria-pressed="false">Quote</button>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" class="btn btn-toolbar" id="new-doc-btn">New</button>
+              <button type="button" class="btn btn-toolbar" id="save-doc-btn">Save</button>
+              <button type="button" class="btn btn-accent" id="print-btn">
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M7 9V4h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                Print / Save PDF
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="editor-panel no-print">
+              <section class="saved-panel" aria-labelledby="saved-heading">
+                <div class="saved-head">
+                  <h3 id="saved-heading">Saved documents <span class="count-pill" id="saved-count">0</span></h3>
+                  <div class="data-actions">
+                    <button type="button" class="link-btn" id="export-json-btn">Export JSON</button>
+                    <button type="button" class="link-btn" id="import-json-btn">Import JSON</button>
+                    <button type="button" class="link-btn link-danger" id="clear-all-btn">Clear all data</button>
+                  </div>
+                </div>
+                <div id="saved-list" class="saved-list"></div>
+                <p class="field-hint">Stored only in this browser. Export a backup before clearing browser data.</p>
+              </section>
+
+              <form id="editor-form" novalidate autocomplete="off">
+                <fieldset class="editor-section">
+                  <legend>Your business</legend>
+                  <div class="field-grid">
+                    <div class="field field-full">
+                      <span class="label-text">Logo <span class="optional">(optional)</span></span>
+                      <div class="logo-controls">
+                        <div class="logo-thumb" id="logo-thumb" aria-hidden="true"><span>No logo</span></div>
+                        <div class="logo-input-group">
+                          <input type="file" id="logo-input" accept="image/png,image/jpeg,image/webp" aria-label="Upload business logo">
+                          <button type="button" class="link-btn link-danger" id="remove-logo-btn" hidden>Remove logo</button>
+                          <p class="field-hint">PNG, JPG or WebP. Resized and stored in this browser only.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field field-full">
+                      <label for="business-name">Business or your name</label>
+                      <input type="text" id="business-name" maxlength="200" autocomplete="organization" placeholder="e.g. Harbour &amp; Pine Studio">
+                    </div>
+                    <div class="field">
+                      <label for="business-email">Email</label>
+                      <input type="email" id="business-email" maxlength="200" autocomplete="email" placeholder="hello@example.com">
+                    </div>
+                    <div class="field">
+                      <label for="business-phone">Phone <span class="optional">(optional)</span></label>
+                      <input type="tel" id="business-phone" maxlength="60" autocomplete="tel" placeholder="(250) 555-0142">
+                    </div>
+                    <div class="field field-full">
+                      <label for="business-address">Business address</label>
+                      <textarea id="business-address" rows="2" maxlength="500" placeholder="123 Main Street&#10;Victoria, BC V8V 1A1"></textarea>
+                    </div>
+                    <div class="field field-full">
+                      <label for="business-tax-number">Business / tax number <span class="optional">(optional)</span></label>
+                      <input type="text" id="business-tax-number" maxlength="80" placeholder="GST/HST registration number, if you show one">
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="editor-section">
+                  <legend>Client or customer</legend>
+                  <div class="field-grid">
+                    <div class="field field-full">
+                      <label for="client-name">Client name</label>
+                      <input type="text" id="client-name" maxlength="200" placeholder="e.g. Cedar Lane Cafe">
+                    </div>
+                    <div class="field field-full">
+                      <label for="client-email">Client email <span class="optional">(optional)</span></label>
+                      <input type="email" id="client-email" maxlength="200" placeholder="accounts@example.com">
+                    </div>
+                    <div class="field field-full">
+                      <label for="client-address">Client address <span class="optional">(optional)</span></label>
+                      <textarea id="client-address" rows="2" maxlength="500" placeholder="456 Harbour Road&#10;Victoria, BC V8W 1A1"></textarea>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="editor-section">
+                  <legend>Document details</legend>
+                  <div class="field-grid">
+                    <div class="field">
+                      <label for="doc-number">Document number</label>
+                      <input type="text" id="doc-number" maxlength="60" spellcheck="false">
+                      <p class="field-hint">Auto-numbered. Type your own if you prefer.</p>
+                    </div>
+                    <div class="field">
+                      <label for="currency">Currency</label>
+                      <select id="currency"></select>
+                    </div>
+                    <div class="field">
+                      <label for="issue-date">Issue date</label>
+                      <input type="date" id="issue-date">
+                    </div>
+                    <div class="field" data-date-for="invoice" hidden>
+                      <label for="due-date">Due date</label>
+                      <input type="date" id="due-date">
+                    </div>
+                    <div class="field" data-date-for="quote" hidden>
+                      <label for="valid-until">Valid until</label>
+                      <input type="date" id="valid-until">
+                    </div>
+                    <div class="field" data-date-for="receipt" hidden>
+                      <label for="paid-date">Paid date</label>
+                      <input type="date" id="paid-date">
+                    </div>
+                    <div class="field field-full" id="payment-method-field" hidden>
+                      <label for="payment-method">Payment method</label>
+                      <input type="text" id="payment-method" list="payment-methods" maxlength="60" placeholder="e.g. Interac e-Transfer">
+                      <datalist id="payment-methods">
+                        <option value="Interac e-Transfer"></option>
+                        <option value="Bank transfer"></option>
+                        <option value="Credit card"></option>
+                        <option value="Debit card"></option>
+                        <option value="Cash"></option>
+                        <option value="Cheque"></option>
+                        <option value="PayPal"></option>
+                      </datalist>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="editor-section">
+                  <legend>Line items</legend>
+                  <div id="items-list" class="items-list"></div>
+                  <button type="button" class="btn btn-secondary btn-small add-item-btn" id="add-item-btn">
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+                    Add line item
+                  </button>
+                  <p class="field-hint">Leave <strong>Taxable</strong> checked for items that should have tax applied. Uncheck it for exempt or zero-rated items.</p>
+                </fieldset>
+
+                <fieldset class="editor-section">
+                  <legend>Discount and taxes</legend>
+                  <div class="field-grid">
+                    <div class="field">
+                      <label for="discount-mode">Discount</label>
+                      <select id="discount-mode">
+                        <option value="none">No discount</option>
+                        <option value="percent">Percent (%)</option>
+                        <option value="fixed">Fixed amount</option>
+                      </select>
+                    </div>
+                    <div class="field" id="discount-value-wrap" hidden>
+                      <label for="discount-value" id="discount-value-label">Discount value</label>
+                      <input type="number" id="discount-value" min="0" step="any" inputmode="decimal" placeholder="0">
+                    </div>
+                    <div class="field">
+                      <label for="tax-preset">Tax preset</label>
+                      <select id="tax-preset"></select>
+                    </div>
+                    <div class="field field-spacer" aria-hidden="true"></div>
+                    <div class="field">
+                      <label for="tax1-label">Tax 1 label</label>
+                      <input type="text" id="tax1-label" maxlength="24" placeholder="GST">
+                    </div>
+                    <div class="field">
+                      <label for="tax1-rate">Tax 1 rate (%)</label>
+                      <input type="number" id="tax1-rate" min="0" max="100" step="any" inputmode="decimal" placeholder="0">
+                    </div>
+                    <div class="field">
+                      <label for="tax2-label">Tax 2 label <span class="optional">(optional)</span></label>
+                      <input type="text" id="tax2-label" maxlength="24" placeholder="PST">
+                    </div>
+                    <div class="field">
+                      <label for="tax2-rate">Tax 2 rate (%)</label>
+                      <input type="number" id="tax2-rate" min="0" max="100" step="any" inputmode="decimal" placeholder="0">
+                    </div>
+                  </div>
+                  <p class="field-hint">Taxes apply only to lines marked Taxable, after a proportional share of any discount. Set a rate to 0 to remove a tax.</p>
+                </fieldset>
+
+                <fieldset class="editor-section">
+                  <legend>Notes and terms</legend>
+                  <div class="field-grid">
+                    <div class="field field-full">
+                      <label for="notes">Notes <span class="optional">(optional)</span></label>
+                      <textarea id="notes" rows="3" maxlength="2000" placeholder="A short note for your client, such as a thank-you or project summary."></textarea>
+                    </div>
+                    <div class="field field-full" id="terms-field">
+                      <label for="terms" id="terms-label">Payment terms</label>
+                      <textarea id="terms" rows="3" maxlength="2000" placeholder="e.g. Payment is due within 14 days."></textarea>
+                    </div>
+                  </div>
+                  <p class="field-hint">Notes and terms appear below the totals. For receipts, notes are shown and payment terms are hidden.</p>
+                </fieldset>
+              </form>
+            </div>
+
+            <div class="preview-panel">
+              <div class="preview-top no-print">
+                <span class="preview-label">Live preview</span>
+                <span class="preview-hint">Letter size · updates as you type</span>
+              </div>
+              <div id="doc-preview" class="doc-preview" role="region" aria-label="Live document preview"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="tool-note no-print">Your document is saved only in this browser's local storage. Use <strong>Export JSON</strong> to keep a backup. NorthInvoice is not tax or legal advice.</p>
+      </div>
+    </section>
+
+    <section class="how-section no-print" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">From blank page to ready-to-send in three steps.</h2>
+          <p>No templates to hunt for and no account to create. Start with the free generator and keep your data on your own computer.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Add your details</h3>
+            <p>Enter your business and client information, then pick a tax preset. You can change any rate or label.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Check the live preview</h3>
+            <p>Add line items, a discount, notes and payment terms. The printable document updates as you type.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Print or save as PDF</h3>
+            <p>Select <strong>Print / Save PDF</strong>, then choose your printer or “Save as PDF” in the browser print window.</p>
+          </article>
+        </div>
+        <div class="feature-band">
+          <div class="feature-band-copy">
+            <h3>What the free tool handles</h3>
+            <p>Everything you need to send a clear, professional document without handing your client list to another company.</p>
+          </div>
+          <ul class="check-list two-col" role="list">
+            <li>Invoices, receipts and quotes</li>
+            <li>GST, HST and PST presets plus custom rates</li>
+            <li>Six currencies, including CAD and USD</li>
+            <li>Discounts, taxable and non-taxable lines</li>
+            <li>Saved documents in this browser</li>
+            <li>JSON backup and restore</li>
+            <li>Business logo on the document</li>
+            <li>No watermark and no signup</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section no-print" id="pro" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Simple pricing</p>
+          <h2 id="pricing-title">Free core. Optional Pro Pack.</h2>
+          <p>The generator is free and stays free. If you want a few extra tools for your business, the Pro Pack is one payment of $19 CAD.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card price-free">
+            <div class="price-top">
+              <h3>Free</h3>
+              <p class="price-amount">$0</p>
+              <p class="price-sub">No account. No time limit.</p>
+            </div>
+            <ul class="check-list" role="list">
+              <li>Invoice, receipt and quote generator</li>
+              <li>GST, HST and PST presets</li>
+              <li>Unlimited saved documents in this browser</li>
+              <li>Print or save as clean PDF</li>
+              <li>JSON backup and restore</li>
+              <li>No watermark</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#tool">Start free</a>
+          </article>
+
+          <article class="price-card price-pro">
+            <div class="price-top">
+              <div class="price-flag-row">
+                <h3>Pro Pack</h3>
+                <span class="price-flag">One-time</span>
+              </div>
+              <p class="price-amount">$19 <span>CAD</span></p>
+              <p class="price-sub">A one-time purchase. No subscription.</p>
+            </div>
+            <ul class="check-list check-list-light" role="list">
+              <li>3 premium browser-editable templates for invoices, quotes and receipts</li>
+              <li>Bookkeeping tracker spreadsheet</li>
+              <li>Pricing calculator spreadsheet</li>
+              <li>Invoice register spreadsheet</li>
+              <li>Quick-start guide</li>
+            </ul>
+            <button type="button" class="btn btn-light btn-block" id="pro-checkout" disabled aria-describedby="pro-checkout-note">Checkout opens soon</button>
+            <p class="price-note" id="pro-checkout-note">Checkout is not connected yet. The free tool is fully usable now.</p>
+          </article>
+        </div>
+        <p class="pricing-footnote">The Pro Pack is a separate digital download. When checkout is live, payment and delivery are handled by the store shown at checkout. Prices are in Canadian dollars; applicable taxes may be added at checkout.</p>
+      </div>
+    </section>
+
+    <section class="faq-section no-print" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Straight answers.</h2>
+          <p>Still unsure? Open an issue on the GitHub repository and we will take a look.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is it really free?</summary>
+            <div class="faq-answer"><p>Yes. The invoice, receipt and quote generator is free to use, with no account, trial timer or watermark. The optional Pro Pack is a one-time $19 CAD purchase for extra templates and spreadsheets. You do not need it to use the generator.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Where is my document data stored?</summary>
+            <div class="faq-answer"><p>In your browser's local storage on this device. The tool does not upload your business details, client details, logo or documents to a server, and it does not include analytics or tracking scripts. Clearing your browser data or using a different browser will remove or hide the data, so export a JSON backup for anything important.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Does NorthInvoice calculate GST, HST and PST correctly?</summary>
+            <div class="faq-answer"><p>It applies the rates and labels you enter to taxable line items, after a proportional share of any discount, and rounds each line and tax amount to the nearest cent. Presets are starting points only. Tax rules depend on what you sell, where you sell it and whether you are registered. NorthInvoice is not tax advice. Confirm your rates and obligations with the CRA and your province.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I create a PDF?</summary>
+            <div class="faq-answer"><p>Select <strong>Print / Save PDF</strong>. In the browser print window, choose your printer or select “Save as PDF” as the destination. The print layout uses Letter paper and hides the editor, menus and other page content. You can also use your browser's normal print command.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use it in any Canadian province or territory?</summary>
+            <div class="faq-answer"><p>Yes. Choose a preset such as GST only, HST, or GST with PST, or enter your own labels and rates. The presets cover the common federal and provincial combinations, but you remain responsible for confirming the correct treatment for your business and your customer.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What happens to my data if I clear my browser?</summary>
+            <div class="faq-answer"><p>Saved documents and the current draft are kept in local storage, so clearing site data, resetting the browser or switching devices removes them. Use <strong>Export JSON</strong> to download a backup first. You can restore it later with <strong>Import JSON</strong>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What is in the Pro Pack?</summary>
+            <div class="faq-answer"><p>The Pro Pack is a separate digital download for $19 CAD. It contains three premium browser-editable templates for invoices, quotes and receipts, three spreadsheet tools (a bookkeeping tracker, a pricing calculator and an invoice register) and a quick-start guide. The free generator does not require it.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Does it work offline? Do I need an account?</summary>
+            <div class="faq-answer"><p>No account is needed. After the page has loaded, the tool makes no network requests and keeps working without an internet connection. Loading the page for the first time, or opening a link, still needs a connection.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#top" aria-label="NorthInvoice home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="34" height="34" focusable="false">
+              <rect width="40" height="40" rx="11" fill="currentColor"></rect>
+              <path d="M20 6l3.2 10.8L34 20l-10.8 3.2L20 34l-3.2-10.8L6 20l10.8-3.2z" fill="#1c2722"></path>
+              <circle cx="20" cy="20" r="2.6" fill="#b84a24"></circle>
+            </svg>
+          </span>
+          <span class="brand-word">North<span class="brand-word-accent">Invoice</span></span>
+        </a>
+        <p>Free invoices, receipts and quotes that stay in your browser. Built for Canadian freelancers and small businesses.</p>
+        <p class="footer-small">Made in British Columbia, Canada.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="#tool">Free generator</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pro">Pro Pack</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More</h3>
+        <ul role="list">
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://github.com/romanscholle16-ai/northinvoice" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
+          <li><a href="https://github.com/romanscholle16-ai/northinvoice/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 NorthInvoice. Not tax or legal advice.</p>
+      <p>Free invoices that stay in your browser.</p>
+    </div>
+  </footer>
+
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
