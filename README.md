@@ -3,6 +3,7 @@
 Free, private, browser-only invoice, receipt and quote generator for Canadian freelancers and small businesses. No signup. No install. Documents stay in your browser.
 
 - **Live free tool:** https://northinvoice-c1dlab.freebuff.site
+- **Free guide:** [How to make a GST/HST invoice in Canada](https://northinvoice-c1dlab.freebuff.site/guide-gst-hst-invoice.html)
 - **Support / bug reports:** [Issues](https://github.com/romanscholle16-ai/northinvoice/issues)
 - **Paid Pro Pack (C$19 one-time):** https://payhip.com/b/Whgvb
 
@@ -17,10 +18,10 @@ This mirror is for transparency and issue tracking. GitHub Pages is not used for
 
 ## Privacy note
 
-The generator code stores documents in browser local storage and sends no document data to a server. The hosted site is served by Freebuff Sites (Cloudflare), so Cloudflare processes standard web request data. Checkout is handled by Payhip and PayPal. See the live [privacy page](https://northinvoice-c1dlab.freebuff.site/privacy) and [terms](https://northinvoice-c1dlab.freebuff.site/terms).
+The generator code stores documents in browser local storage and sends no document data to a server. NorthInvoice adds no analytics or tracking of its own. The hosting provider (Freebuff Sites on Cloudflare) may inject Cloudflare's own web analytics beacon, and processes standard web request data. Checkout is handled by Payhip and PayPal. See the live [privacy page](https://northinvoice-c1dlab.freebuff.site/privacy), [terms](https://northinvoice-c1dlab.freebuff.site/terms) and [GST/HST invoice guide](https://northinvoice-c1dlab.freebuff.site/guide-gst-hst-invoice.html).
 
 ## Honest limits
 
-The tool is not tax, legal or accounting advice. Tax presets are editable defaults. The browser's Print / Save PDF function is used to create PDFs. Actual sales and revenue are recorded only after a real confirmed order; no income is guaranteed.
+The tool and guide are not tax, legal or accounting advice. Tax presets are editable defaults. The browser's Print / Save PDF function is used to create PDFs. Actual sales and revenue are recorded only after a real confirmed order; no income is guaranteed.
 
 All rights reserved. No licence is granted to redistribute the Pro Pack or to resell the site.
